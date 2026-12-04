@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-navy: #0A0F2C;
+  --accent-gold: #FFD700;
+  --font-barlow-condensed: 'Barlow Condensed', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #0A0F2C;
+  color: #FFFFFF;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-display {
+  font-family: var(--font-barlow-condensed), system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Custom scrollbar for dark stadium theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #06091B;
+}
+::-webkit-scrollbar-thumb {
+  background: #273469;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFD700;
+}
